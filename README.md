@@ -4,43 +4,41 @@ A student who likes coding and gaming!
 
 #### 🏗️ What I've been working on
 
-- [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(3 days ago)**
-- [`otter`](https://github.com/ImShyMike/otter) - _Search engine for all Hack Club projects!_ **(6 days ago)**
-- [`claude-hours`](https://github.com/ImShyMike/claude-hours) - _agentic hour tracking™_ **(1 week ago)**
-- [`hackatime`](https://github.com/hackclub/hackatime) - _Free, open source, WakaTime-compatible coding time tracker_ **(2 weeks ago)**
-- [`nephthys-plus`](https://github.com/hackclub/nephthys-plus) - _Nephthys built for the community at large_ **(1 month ago)**
-- [`data-warehouse`](https://github.com/hackclub/data-warehouse) - _Dagster data scripts for Hack Club. Owned by @24c02. Please talk to it before editing._ **(1 month ago)**
-- [`nephthys`](https://github.com/hackclub/nephthys) - _Support bot for the Hack Club Slack_ **(1 month ago)**
-- [`nephthys-attend`](https://github.com/hackclub/nephthys-attend) - _Nephthys, from the attend-haven-transcript branch_ **(1 month ago)**
+- [`airtable-openmap`](https://github.com/ImShyMike/airtable-openmap) - _A better airtable map extension!_ **(1 day ago)**
+- [`hcbsearch`](https://github.com/ImShyMike/hcbsearch) - _Search, charts, insights and stats for HCB data_ **(1 day ago)**
+- [`vscode-hackatime`](https://github.com/hackclub/vscode-hackatime) - _Visual Studio Code plugin for automatic time tracking and metrics generated from your programming activity. _ **(3 days ago)**
+- [`hcb`](https://github.com/hackclub/hcb) - _🏦 Open source, transparency-orientated fiscal sponsorship platform for hackers & creatives._ **(3 days ago)**
+- [`theseus`](https://github.com/hackclub/theseus) - _hack club's new warehouse & letter mail system!_ **(1 week ago)**
+- [`pgcloud`](https://github.com/ImShyMike/pgcloud) - _slack ping group visualizer_ **(1 week ago)**
+- [`otter`](https://github.com/ImShyMike/otter) - _Search engine for all Hack Club projects!_ **(1 month ago)**
+- [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(1 month ago)**
 
 #### 📦 My most popular repos
 
-- [`hackatime-heatmap`](https://github.com/ImShyMike/hackatime-heatmap) - _Easy to set up Hackatime coding activity heatmap for your profile!_ **(35⭐)**
-- [`rustytime`](https://github.com/ImShyMike/rustytime) - _🕒 blazingly fast time tracking for developers_ **(34⭐)**
+- [`hackatime-heatmap`](https://github.com/ImShyMike/hackatime-heatmap) - _Easy to set up Hackatime coding activity heatmap for your profile!_ **(40⭐)**
+- [`rustytime`](https://github.com/ImShyMike/rustytime) - _🕒 blazingly fast time tracking for developers_ **(35⭐)**
 - [`waka-relay`](https://github.com/ImShyMike/waka-relay) - _📊 A self-hosted app that relays WakaTime heartbeats to multiple instances_ **(30⭐)**
-- [`timesplit`](https://github.com/ImShyMike/timesplit) - _The easy way to use multiple WakaTime compatible instances at once!_ **(17⭐)**
-- [`otter`](https://github.com/ImShyMike/otter) - _Search engine for all Hack Club projects!_ **(15⭐)**
+- [`otter`](https://github.com/ImShyMike/otter) - _Search engine for all Hack Club projects!_ **(20⭐)**
+- [`timesplit`](https://github.com/ImShyMike/timesplit) - _The easy way to use multiple WakaTime compatible instances at once!_ **(19⭐)**
 
 #### 🔨 My recent pull requests
 
-- [**Revert "Update record for api.terra.hackclub.com (#3962)"**](https://github.com/hackclub/dns/pull/4000) on [`dns`](https://github.com/hackclub/dns) **(3 days ago)**
-- [**Update record for api.terra.hackclub.com**](https://github.com/hackclub/dns/pull/3962) on [`dns`](https://github.com/hackclub/dns) **(1 week ago)**
-- [**Admin API improvements**](https://github.com/hackclub/hackatime/pull/1779) on [`hackatime`](https://github.com/hackclub/hackatime) **(2 weeks ago)**
+- [**fix active storage configuration**](https://github.com/hackclub/theseus/pull/357) on [`theseus`](https://github.com/hackclub/theseus) **(1 week ago)**
+- [**[Wrapped] Geocode merchant postcodes by country**](https://github.com/hackclub/hcb/pull/16492) on [`hcb`](https://github.com/hackclub/hcb) **(2 weeks ago)**
+- [**Fix icons with fill="none"**](https://github.com/hackclub/yellow_pages/pull/106) on [`yellow_pages`](https://github.com/hackclub/yellow_pages) **(3 weeks ago)**
 
 #### 📡  My [_`hackatime`_](https://hackatime.hackclub.com) stats from this week
 ```text
 💾 Languages:
-HTML             1h 50m 12s   ███████████░░░░░░░░░░░░░░  43.71%
-TypeScript       1h 6m 19s    ███████░░░░░░░░░░░░░░░░░░  26.31%
-JSON             34m 10s      ████░░░░░░░░░░░░░░░░░░░░░  13.55%
-unknown          12m 54s      ██░░░░░░░░░░░░░░░░░░░░░░░  5.12%
-Svelte           11m 54s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.72%
+Markdown           18m 1s    █████████████████░░░░░░░░  66.61%
+Shell              4m 10s    ████░░░░░░░░░░░░░░░░░░░░░  15.40%
+unknown            2m 47s    ███░░░░░░░░░░░░░░░░░░░░░░  10.29%
+TypeScript         2m 5s     ██░░░░░░░░░░░░░░░░░░░░░░░  7.70%
 
 💼 Projects:
-drydock          2h 28m 7s    ████████████████████░░░░░  76.18%
-poc              22m 13s      ███░░░░░░░░░░░░░░░░░░░░░░  11.43%
-the-great-list   14m 45s      ██░░░░░░░░░░░░░░░░░░░░░░░  7.59%
-terra            9m 21s       ██░░░░░░░░░░░░░░░░░░░░░░░  4.81%
+airtable-openmap   13m 50s   █████████████████░░░░░░░░  66.40%
+dscan              6m 50s    █████████░░░░░░░░░░░░░░░░  32.80%
+ysws-matcher       10s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.80%
 ```
 #### 💻 My coding activity
 <a href="https://heatmap.shymike.dev?id=263&labels=true&standalone=true" title="Click to view detailed data for each day!">
